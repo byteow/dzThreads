@@ -1,0 +1,14 @@
+C:\Users\Кирилл\Desktop\c#\dz4\bin\Debug\net9.0\dz4.exe
+C:\Users\Кирилл\Desktop\c#\dz4\bin\Debug\net9.0\dz4.deps.json
+C:\Users\Кирилл\Desktop\c#\dz4\bin\Debug\net9.0\dz4.runtimeconfig.json
+C:\Users\Кирилл\Desktop\c#\dz4\bin\Debug\net9.0\dz4.dll
+C:\Users\Кирилл\Desktop\c#\dz4\bin\Debug\net9.0\dz4.pdb
+C:\Users\Кирилл\Desktop\c#\dz4\obj\Debug\net9.0\dz4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Кирилл\Desktop\c#\dz4\obj\Debug\net9.0\dz4.AssemblyInfoInputs.cache
+C:\Users\Кирилл\Desktop\c#\dz4\obj\Debug\net9.0\dz4.AssemblyInfo.cs
+C:\Users\Кирилл\Desktop\c#\dz4\obj\Debug\net9.0\dz4.csproj.CoreCompileInputs.cache
+C:\Users\Кирилл\Desktop\c#\dz4\obj\Debug\net9.0\dz4.dll
+C:\Users\Кирилл\Desktop\c#\dz4\obj\Debug\net9.0\refint\dz4.dll
+C:\Users\Кирилл\Desktop\c#\dz4\obj\Debug\net9.0\dz4.pdb
+C:\Users\Кирилл\Desktop\c#\dz4\obj\Debug\net9.0\dz4.genruntimeconfig.cache
+C:\Users\Кирилл\Desktop\c#\dz4\obj\Debug\net9.0\ref\dz4.dll
